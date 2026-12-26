@@ -1,0 +1,33 @@
+file,original_genre,new_genre,artist_title
+disco.00011.wav,disco,pop,Billy Ocean – Can You Feel It
+disco.00020.wav,disco,blues,Clarence Carter – Patches
+disco.00023.wav,disco,pop,La Toya Jackson – Playboy
+disco.00026.wav,disco,pop,La Toya Jackson – (Baby) Do The Salsa
+disco.00027.wav,disco,hip-hop,Rapper's Delight
+hiphop.00026.wav,hip-hop,pop,3LW – No More
+hiphop.00031.wav,hip-hop,pop,Pink – Can't Take Me Home
+jazz.00000.wav,jazz,classical,"Leonard Bernstein – On the Town: Three Dance Episodes, Mvt. 1"
+jazz.00001.wav,jazz,classical,"Leonard Bernstein – Symphonic Dances from West Side Story, Prologue"
+metal.00021.wav,metal,rock,Creed – I'm Eighteen
+metal.00029.wav,metal,rock,Living Colour – Glamour Boys
+metal.00046.wav,metal,rock,New Bomb Turks – Hammerless Nail
+metal.00050.wav,metal,rock,New Bomb Turks – Jukebox Lean
+metal.00051.wav,metal,rock,New Bomb Turks – Jeers of a Clown
+metal.00059.wav,metal,rock,Queen – Tear It Up
+metal.00060.wav,metal,rock,Queen – We Will Rock You
+metal.00071.wav,metal,rock,Def Leppard – Pour Some Sugar On Me
+metal.00072.wav,metal,rock,Deep Purple – Smoke On The Water
+metal.00079.wav,metal,rock,Def Leppard – Photograph
+metal.00086.wav,metal,rock,Bon Jovi – You Give Love A Bad Name
+rock.00015.wav,rock,pop,McCartney – Coming Up
+rock.00027.wav,rock,pop,Beach Boys – Good Vibrations
+rock.00036.wav,rock,pop,Billy Joel – Movin' Out
+rock.00071.wav,rock,pop,Simply Red – Something Got Me Started
+rock.00072.wav,rock,pop,Simply Red – Stars
+rock.00073.wav,rock,pop,Simply Red – Thrill Me
+rock.00074.wav,rock,pop,Simply Red – Your Mirror
+rock.00076.wav,rock,pop,Simply Red – For Your Babies
+rock.00077.wav,rock,pop,Simply Red – Freedom
+rock.00078.wav,rock,pop,Simply Red – Wonderland
+pop.00009.wav,pop,rock,Alanis Morissette – You Oughta Know
+reggae.00052.wav,reggae,hip-hop,Pras – Ghetto Supastar
